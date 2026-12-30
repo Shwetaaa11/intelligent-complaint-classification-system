@@ -1,0 +1,27 @@
+# Dataset and model artifacts
+data/raw/
+data/processed/
+splits/
+models/
+*.duckdb
+*.duckdb.wal
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.log
