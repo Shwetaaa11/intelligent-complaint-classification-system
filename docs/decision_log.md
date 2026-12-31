@@ -34,3 +34,19 @@
 
 \- No paid APIs or cloud services
 
+
+
+\## Deployment
+
+
+
+\- Framework: Streamlit
+
+\- Hosting: Streamlit Community Cloud
+
+\- Deployment branch: main
+
+\- Entry point: app/streamlit\_app.py
+
+\- Initial deployment feasibility test: Successful
+
