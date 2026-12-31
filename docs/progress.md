@@ -6,7 +6,7 @@
 
 
 
-Phase 1 - Data Ingestion
+Phase 2 - Exploratory Data Analysis
 
 
 
@@ -18,35 +18,87 @@ Status: Completed
 
 
 
-\- Created the project directory.
+\- Created the dedicated Conda environment.
 
-\- Created the complaint-nlp Conda environment.
+\- Configured Python 3.11.18 and JupyterLab 4.7.0.
 
-\- Configured Python 3.11.18.
+\- Initialized Git and created the GitHub repository.
 
-\- Configured the classic Conda solver.
+\- Configured dataset and model artifact exclusions.
 
-\- Installed JupyterLab 4.7.0 and IPyKernel.
+\- Successfully tested Streamlit locally and on Community Cloud.
 
-\- Initialized the Git repository.
+\- Verified public access to the test application.
 
-\- Configured the main branch.
 
-\- Created .gitignore.
 
-\- Created notebooks, docs and app directories.
+\## Phase 1 - Data Ingestion
 
-\- Created project progress and technical decision logs.
 
-\- Created the GitHub repository.
 
-\- Successfully pushed the initial project files.
+Status: Completed
 
-\- Installed and tested Streamlit locally.
 
-\- Deployed the test application on Streamlit Community Cloud.
 
-\- Verified public application access in Chrome Guest mode.
+\- Verified the official CFPB narratives archive.
+
+\- Downloaded and processed all 13 selected archives.
+
+\- Recorded source URLs, download dates and SHA-256 checksums.
+
+\- Implemented reusable ingestion and data-quality functions.
+
+\- Converted cleaned datasets to Parquet using DuckDB.
+
+\- Validated individual archives and combined dataset integrity.
+
+\- Saved aggregate ingestion and coverage reports.
+
+\- Verified and froze chronological split boundaries.
+
+\- Completed dataset documentation.
+
+
+
+\## Dataset Results
+
+
+
+\- Raw records: 10,915,592
+
+\- Cleaned records: 2,279,089
+
+\- Unique complaint IDs: 2,279,089
+
+\- Duplicate complaint ID rows: 0
+
+\- Product categories: 11
+
+\- Processed Parquet size: 335.45 MiB
+
+\- Date range: September 2023 - April 2026
+
+
+
+\## Preliminary Split Sizes
+
+
+
+| Split | Records |
+
+|---|---:|
+
+| Training | 1,675,180 |
+
+| Validation | 316,064 |
+
+| Calibration | 210,802 |
+
+| Test | 77,043 |
+
+
+
+Counts are preliminary and precede narrative deduplication.
 
 
 
@@ -70,11 +122,15 @@ https://intelligent-complaint-classification.streamlit.app
 
 
 
-\- Conda libmamba solver compatibility warning persists,
+\- Conda libmamba compatibility warning.
 
-&#x20; but the classic solver is functional.
+\- Significant category distribution shift across time.
 
-\- Final model deployment feasibility remains to be evaluated.
+\- Narrative-level duplicate detection is pending.
+
+\- Privacy screening before cloud training is pending.
+
+\- Final model deployment feasibility is pending.
 
 
 
@@ -82,17 +138,17 @@ https://intelligent-complaint-classification.streamlit.app
 
 
 
-\- Verify the official CFPB complaint narratives archive.
+\- Create the EDA notebook.
 
-\- Review dataset usage terms.
+\- Analyse training and validation data only.
 
-\- Configure safe local dataset storage.
+\- Evaluate class imbalance.
 
-\- Install DuckDB and required data-processing libraries.
+\- Analyse complaint lengths and monthly trends.
 
-\- Download and examine the first archive.
+\- Explore vocabulary and n-grams.
 
-\- Create the dataset manifest.
+\- Investigate duplicate and templated narratives.
 
-\- Begin data ingestion and Parquet conversion.
+\- Prepare leakage-controlled chronological datasets.
 

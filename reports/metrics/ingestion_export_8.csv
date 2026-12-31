@@ -1,0 +1,2 @@
+export_id,total_rows,unique_ids,invalid_ids,invalid_or_missing_dates,missing_products,missing_narratives,earliest_date,latest_date,cleaned_rows,parquet_file,parquet_size_bytes
+8,591058,591058,0,0,0,436142,2024-11-01,2024-12-31,154916,complaints_2024_11_12.parquet,22516800

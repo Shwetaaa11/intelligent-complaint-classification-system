@@ -2,6 +2,10 @@
 
 
 
+Last updated: 2026-12-31
+
+
+
 \## Development Environment
 
 
@@ -15,6 +19,8 @@
 \- Conda solver: classic
 
 \- JupyterLab: 4.7.0
+
+\- DuckDB: 2.0.1
 
 \- Operating system: Windows 11
 
@@ -60,6 +66,12 @@
 
 
 
+Repository URL:
+
+https://github.com/Shwetaaa11/intelligent-complaint-classification-system
+
+
+
 \## Deployment
 
 
@@ -80,7 +92,257 @@
 
 \- Final model deployment feasibility: Pending
 
-\- URL: https://intelligent-complaint-classification.streamlit.app
+
+
+Application URL:
+
+https://intelligent-complaint-classification.streamlit.app
+
+
+
+\## Dataset Selection
+
+
+
+\- Source: CFPB Consumer Complaint Database Narratives Archive
+
+\- Selected period: September 1, 2023 - April 30, 2026
+
+\- Selected archives: Exports 5 through 17
+
+\- Total archives: 13
+
+\- Download date: 2026-12-31
+
+\- Dataset snapshot recorded in data/manifest.csv
+
+\- SHA-256 checksum recorded for every source archive
+
+
+
+Official source:
+
+https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/
+
+
+
+\## Dataset Storage
+
+
+
+\- Raw archives and CSV files: data/raw/
+
+\- Processed Parquet datasets: data/processed/
+
+\- Dataset manifest: data/manifest.csv
+
+\- Aggregate quality reports: reports/metrics/
+
+\- Data storage remains inside the existing OneDrive project
+
+&#x20; directory, as approved.
+
+\- Git exclusion verified for raw and processed data folders.
+
+\- OneDrive synchronisation is separate from Git exclusion.
+
+
+
+\## Data Processing Decisions
+
+
+
+\- Analytical database: DuckDB
+
+\- Database connection: In-memory
+
+\- Configured memory limit: 2 GB
+
+\- Processing threads: 2
+
+\- Storage format: Apache Parquet
+
+\- Compression: ZSTD
+
+\- Sequential archive processing
+
+\- Original source files preserved
+
+\- CSV columns initially loaded as VARCHAR
+
+\- Dates converted using TRY\_CAST
+
+\- Complaint IDs validated using regular expressions
+
+\- Records without usable narratives excluded
+
+\- Original narrative text preserved
+
+\- No product category merging performed
+
+
+
+\## Model Input and Target
+
+
+
+| Field | Purpose |
+
+|---|---|
+
+| complaint\_id | Identification and duplicate checks |
+
+| date\_received | Chronological splitting |
+
+| product | Target variable |
+
+| narrative | Model input |
+
+
+
+Only narrative text will be used as a prediction feature.
+
+
+
+Sub-product, issue, company and other potentially
+
+target-revealing variables will not be used for prediction.
+
+
+
+\## Dataset Ingestion Results
+
+
+
+| Metric | Value |
+
+|---|---:|
+
+| Archives processed | 13 |
+
+| Raw complaints | 10,915,592 |
+
+| Records excluded for missing narratives | 8,636,503 |
+
+| Cleaned complaints | 2,279,089 |
+
+| Unique complaint IDs | 2,279,089 |
+
+| Duplicate complaint ID rows | 0 |
+
+| Incomplete cleaned records | 0 |
+
+| Product categories | 11 |
+
+| Monthly coverage | 32 months |
+
+| Total processed Parquet size | 335.45 MiB |
+
+
+
+All archives passed schema validation, data-quality checks
+
+and aggregate Parquet validation.
+
+
+
+Cross-archive complaint ID integrity was verified.
+
+
+
+Counts are preliminary because narrative-level duplicate
+
+detection has not yet been performed.
+
+
+
+\## Frozen Chronological Split Boundaries
+
+
+
+| Split | Start date | End date | Preliminary records |
+
+|---|---|---|---:|
+
+| Training | 2023-09-01 | 2025-06-30 | 1,675,180 |
+
+| Validation | 2025-07-01 | 2025-09-30 | 316,064 |
+
+| Calibration | 2025-10-01 | 2025-12-31 | 210,802 |
+
+| Test | 2026-01-01 | 2026-04-30 | 77,043 |
+
+
+
+\- Boundaries verified using monthly and category counts.
+
+\- All 11 product categories are represented in every split.
+
+\- Chronological boundaries frozen before exploratory modelling.
+
+\- Record counts may change after narrative deduplication.
+
+\- Calibration and test narrative text will not be examined
+
+&#x20; for exploratory modelling decisions.
+
+
+
+\## Observed Dataset Limitations
+
+
+
+\- Significant class imbalance.
+
+\- Narrative availability varies across periods and categories.
+
+\- Only approximately 3.39% of complaints in the test period
+
+&#x20; contain usable narratives.
+
+\- Credit reporting represents approximately 75.45% of training
+
+&#x20; records but only 3.87% of test records.
+
+\- Category distribution differs substantially across periods.
+
+\- The cause of this distribution shift has not been established.
+
+\- Consumer-selected labels may contain label noise.
+
+\- Duplicate and templated narratives may exist.
+
+\- Complaint allegations are not independently verified.
+
+\- The dataset represents US financial products.
+
+
+
+The approved chronological split boundaries remain unchanged.
+
+
+
+\## Data Privacy and Responsible Usage
+
+
+
+\- Raw complaint narratives will not be published on GitHub.
+
+\- Sensitive personal information will not be displayed in
+
+&#x20; public notebook outputs or project documentation.
+
+\- Public demonstrations will use synthetic or appropriately
+
+&#x20; anonymised examples.
+
+\- Data privacy will be reviewed before transferring narrative
+
+&#x20; data to cloud training environments.
+
+\- The application is an educational prototype and is not
+
+&#x20; affiliated with the CFPB.
 
 
 
@@ -88,9 +350,13 @@
 
 
 
-\- Conda-libmamba-solver compatibility warning.
+\- Conda-libmamba-solver compatibility warning persists.
 
-\- Classic solver configured successfully.
+\- Classic dependency solver configured successfully.
 
 \- Environment creation and activation are functional.
+
+\- DuckDB 2.0.1 relations use fetchall() rather than fetchone()
+
+&#x20; for retrieving single-row query results in this implementation.
 
