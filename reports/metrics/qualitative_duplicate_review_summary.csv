@@ -1,0 +1,4 @@
+review_type,reviewed_pairs,minimum_similarity,maximum_similarity
+Conflicting labels,2,0.8202,0.8345
+Higher similarity,2,0.8605,0.8836
+Near threshold,2,0.8207,0.8295

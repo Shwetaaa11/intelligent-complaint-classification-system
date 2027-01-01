@@ -1,0 +1,3 @@
+lsh_threshold,jaccard_threshold,anchor_pairs_checked,remaining_similar_pairs,execution_seconds,redundant_records,residual_similarity_pct
+0.8,0.8,2570,196,58.9,1760,7.6265
+0.65,0.8,1334,1,66.97,2020,0.075

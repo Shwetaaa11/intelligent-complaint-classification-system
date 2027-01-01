@@ -1,0 +1,2 @@
+candidate_records,retained_representatives,matched_training,within_validation_duplicates,minimum_similarity,records_below_threshold
+40000,33338,2730,3932,0.8,0

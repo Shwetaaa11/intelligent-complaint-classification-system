@@ -1,0 +1,5 @@
+dataset_split,total_records,unique_ids,categories
+Training,120000,120000,11
+Validation,20000,20000,11
+Calibration,20000,20000,11
+Test,40000,40000,11

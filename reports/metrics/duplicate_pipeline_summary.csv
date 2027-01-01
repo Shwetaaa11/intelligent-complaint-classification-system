@@ -1,0 +1,5 @@
+dataset_split,original_filtered_records,exact_unique_records,exact_conflict_exclusions,candidate_records,near_duplicate_representatives,near_conflict_exclusions,final_eligible_records,final_primary_records
+Training,1675180,867855,1486,200000,168962,269,168693,120000
+Validation,316064,155488,0,40000,33338,0,33338,20000
+Calibration,210802,111106,0,40000,36043,0,36043,20000
+Test,77043,68595,0,60000,57743,0,57743,40000

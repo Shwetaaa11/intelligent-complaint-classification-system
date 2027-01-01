@@ -1,0 +1,5 @@
+dataset_split,original_records,retained_records,removed_records,removal_pct
+Training,1675180,867855,807325,48.19
+Validation,316064,155488,160576,50.8
+Calibration,210802,111106,99696,47.29
+Test,77043,68595,8448,10.97

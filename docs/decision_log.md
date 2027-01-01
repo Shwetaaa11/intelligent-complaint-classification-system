@@ -424,3 +424,119 @@ will be completed in Phase 3.
 
 \- Scikit-learn: 1.9.1
 
+
+
+\## Phase 3 - Duplicate Detection and Sampling Decisions
+
+
+
+\### Normalized Exact Duplicate Detection
+
+
+
+\- Hash algorithm: SHA-256.
+
+\- Applied across the complete filtered dataset.
+
+\- Retained the earliest complaint by received date.
+
+\- Complaint ID used as a deterministic same-date tie-breaker.
+
+\- Original narratives preserved for model training.
+
+
+
+\### Near-Duplicate Detection
+
+
+
+\- Representation: word five-shingles.
+
+\- Candidate retrieval: MinHash LSH using datasketch.
+
+\- MinHash permutations: 128.
+
+\- Random seed: 42.
+
+\- LSH candidate retrieval threshold: 0.65.
+
+\- Exact Jaccard verification threshold: 0.80.
+
+\- Grouping: chronological representative-based grouping.
+
+\- Methodology tuned using training-period data only.
+
+
+
+Union-Find grouping was rejected because it introduced
+
+transitive similarity drift.
+
+
+
+\### Label Conflict Resolution
+
+
+
+\- Excluded 1,486 conflicting exact-duplicate training
+
+&#x20; representatives.
+
+\- Excluded 269 conflicting near-duplicate training
+
+&#x20; representatives.
+
+\- Training exclusions used training-period labels only.
+
+\- Preserved evaluation representatives with conflict flags
+
+&#x20; for subsequent sensitivity analysis.
+
+
+
+\### Sampling Decisions
+
+
+
+\- Candidate pools: 200K training, 40K validation,
+
+&#x20; 40K calibration and 60K test.
+
+\- Final training size: 120,000.
+
+\- Dominant credit-reporting category capped at 45,119.
+
+\- All other eligible training-category records retained.
+
+\- Validation size: 20,000.
+
+\- Calibration size: 20,000.
+
+\- Primary test size: 40,000.
+
+\- Secondary repeat-inclusive test size: 40,000.
+
+\- No evaluation oversampling.
+
+\- Nested training experiment sizes: 5K, 30K and 120K.
+
+
+
+\### Limitations and Reproducibility
+
+
+
+\- Near-duplicate search is approximate and candidate-limited.
+
+\- Exact normalized hash checks cover the full filtered dataset.
+
+\- Primary and secondary test samples overlap.
+
+\- Repeat-inclusive group identifiers use known near-duplicate
+
+&#x20; mappings, with exact hashes as fallback.
+
+\- Private split indexes are excluded from Git.
+
+\- Aggregate reports and split checksums are version-controlled.
+

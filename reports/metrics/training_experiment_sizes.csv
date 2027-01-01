@@ -1,0 +1,4 @@
+experiment,records,categories
+Sanity check,5000,11
+Intermediate,30000,11
+Full training,120000,11

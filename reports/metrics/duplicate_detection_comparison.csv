@@ -1,0 +1,7 @@
+metric,raw_exact,normalized_exact,difference
+distinct_narratives,1092141,1023343,-68798
+repeated_groups,147709,163496,15787
+redundant_records,899103,967901,68798
+largest_duplicate_group,24444,26798,2354
+conflicting_label_groups,1525,1692,167
+cross_split_duplicate_groups,2656,2883,227

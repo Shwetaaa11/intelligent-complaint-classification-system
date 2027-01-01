@@ -160,3 +160,57 @@ Streamlit:
 
 https://intelligent-complaint-classification.streamlit.app
 
+## Phase 3 - Duplicate Detection and Dataset Splitting
+
+
+
+Status: Completed - implementation and local verification.
+
+
+
+\### Completed
+
+
+
+\- Implemented full-dataset normalized exact hashing.
+
+\- Benchmarked MinHash LSH on 5,000, 25,000 and 50,000 records.
+
+\- Investigated transitive grouping and similarity drift.
+
+\- Selected chronological representative-based grouping.
+
+\- Processed 340,000 near-duplicate candidates.
+
+\- Resolved conflicting training labels.
+
+\- Validated chronological integrity.
+
+\- Constructed final primary datasets containing 200,000 records.
+
+\- Applied dominant-class capping to training only.
+
+\- Constructed nested 5K, 30K and 120K training samples.
+
+\- Preserved all 11 product categories across primary splits.
+
+\- Verified a minimum test class support of 416 records.
+
+\- Constructed a 40,000-record repeat-inclusive secondary test.
+
+\- Prepared evaluation label-conflict sensitivity flags.
+
+\- Completed a heavily redacted qualitative duplicate review.
+
+\- Saved private dataset indexes and SHA-256 manifest.
+
+\- Saved aggregate preparation and validation reports.
+
+
+
+\### Next Phase
+
+
+
+Phase 4 - Classical NLP and Machine Learning Models
+

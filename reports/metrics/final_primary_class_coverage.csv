@@ -1,0 +1,12 @@
+product,training,validation,calibration,test
+Credit reporting or other personal consumer reports,45119,10808,9570,758
+Debt collection,20724,3068,3002,10796
+Checking or savings account,14639,1762,2022,7837
+Credit card,13568,1610,1953,7630
+"Money transfer, virtual currency, or money service",8185,791,1080,3785
+Mortgage,5306,581,703,2853
+Student loan,4278,316,360,1565
+Vehicle loan or lease,3504,459,637,2235
+"Payday loan, title loan, personal loan, or advance loan",2286,336,391,1598
+Prepaid card,1631,165,182,527
+Debt or credit management,760,104,100,416

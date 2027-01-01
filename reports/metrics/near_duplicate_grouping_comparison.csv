@@ -1,0 +1,3 @@
+method,total_groups,redundant_records,largest_group,members_below_threshold
+Union-Find,22890,2110,270,746
+Chronological Representative,23240,1760,70,0
