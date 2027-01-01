@@ -1,0 +1,12 @@
+product,total_complaints,mean_length,median_length,p95_length
+Mortgage,23044,1683.61,1174.0,4713.099999999991
+Vehicle loan or lease,15221,1347.21,932.0,3862.0
+Student loan,18876,1254.7,908.0,3367.25
+"Payday loan, title loan, personal loan, or advance loan",10090,1131.41,784.0,3224.5499999999993
+Credit card,67244,1123.91,768.0,3208.0
+Checking or savings account,67915,1130.07,746.0,3193.0
+Prepaid card,6904,965.53,696.0,2611.8499999999995
+"Money transfer, virtual currency, or money service",66782,843.29,661.0,2030.949999999997
+Credit reporting or other personal consumer reports,1263988,952.88,620.0,2829.0
+Debt collection,131878,896.83,540.0,2768.0
+Debt or credit management,3238,891.73,512.0,2872.1499999999996

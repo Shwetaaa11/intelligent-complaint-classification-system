@@ -360,3 +360,67 @@ The approved chronological split boundaries remain unchanged.
 
 &#x20; for retrieving single-row query results in this implementation.
 
+## Exploratory Data Analysis
+
+
+
+\- EDA restricted to training and validation periods.
+
+\- Development records analysed: 1,991,244.
+
+\- Vocabulary sample: 22,000 training complaints.
+
+\- Sampling strategy: 2,000 complaints per product category.
+
+\- Sampling seed identifier: 42.
+
+\- Vocabulary representations: unigrams and bigrams.
+
+\- Minimum document frequency: 50.
+
+\- Narrative length measured in characters.
+
+
+
+\## Preliminary Duplicate Analysis
+
+
+
+\- Exact narrative comparison: SHA-256 hashing.
+
+\- Distinct development narratives: 1,092,141.
+
+\- Redundant records: 899,103 (45.15%).
+
+\- Repeated groups: 147,709.
+
+\- Largest duplicate group: 24,444.
+
+\- Conflicting label groups: 1,525.
+
+\- Cross-split duplicate groups: 2,656.
+
+
+
+These findings are preliminary. Formal duplicate handling
+
+will be completed in Phase 3.
+
+
+
+\## EDA Library Versions
+
+
+
+\- DuckDB: 2.0.1
+
+\- Pandas: 3.1.2
+
+\- NumPy: 2.4.6
+
+\- Matplotlib: 3.11.2
+
+\- Seaborn: 0.13.2
+
+\- Scikit-learn: 1.9.1
+

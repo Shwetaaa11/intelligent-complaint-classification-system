@@ -6,7 +6,7 @@
 
 
 
-Phase 2 - Exploratory Data Analysis
+Phase 3 - Duplicate Detection and Chronological Splitting
 
 
 
@@ -18,17 +18,11 @@ Status: Completed
 
 
 
-\- Created the dedicated Conda environment.
+\- Configured the dedicated Conda environment.
 
-\- Configured Python 3.11.18 and JupyterLab 4.7.0.
+\- Initialized Git and GitHub.
 
-\- Initialized Git and created the GitHub repository.
-
-\- Configured dataset and model artifact exclusions.
-
-\- Successfully tested Streamlit locally and on Community Cloud.
-
-\- Verified public access to the test application.
+\- Successfully tested local and public Streamlit deployment.
 
 
 
@@ -40,23 +34,47 @@ Status: Completed
 
 
 
-\- Verified the official CFPB narratives archive.
+\- Processed all 13 CFPB complaint archives.
 
-\- Downloaded and processed all 13 selected archives.
+\- Recorded source URLs and SHA-256 checksums.
 
-\- Recorded source URLs, download dates and SHA-256 checksums.
+\- Implemented memory-efficient DuckDB ingestion.
 
-\- Implemented reusable ingestion and data-quality functions.
+\- Converted cleaned datasets to Parquet.
 
-\- Converted cleaned datasets to Parquet using DuckDB.
+\- Validated cross-archive integrity.
 
-\- Validated individual archives and combined dataset integrity.
+\- Froze chronological split boundaries.
 
-\- Saved aggregate ingestion and coverage reports.
 
-\- Verified and froze chronological split boundaries.
 
-\- Completed dataset documentation.
+\## Phase 2 - Exploratory Data Analysis
+
+
+
+Status: Completed
+
+
+
+\- Analysed training and validation data only.
+
+\- Analysed class imbalance and monthly complaint trends.
+
+\- Examined narrative length distributions.
+
+\- Compared narrative lengths across product categories.
+
+\- Analysed common words, bigrams and class-specific vocabulary.
+
+\- Investigated preliminary exact narrative duplicates.
+
+\- Identified potential cross-split leakage and label inconsistency.
+
+\- Saved nine aggregate EDA reports.
+
+\- Saved four analytical visualisations.
+
+\- Recorded library versions.
 
 
 
@@ -64,41 +82,67 @@ Status: Completed
 
 
 
-\- Raw records: 10,915,592
+\- Raw complaints: 10,915,592
 
-\- Cleaned records: 2,279,089
-
-\- Unique complaint IDs: 2,279,089
-
-\- Duplicate complaint ID rows: 0
+\- Cleaned complaints: 2,279,089
 
 \- Product categories: 11
 
 \- Processed Parquet size: 335.45 MiB
 
-\- Date range: September 2023 - April 2026
+\- Development records: 1,991,244
 
 
 
-\## Preliminary Split Sizes
+\## Preliminary Duplicate Findings
 
 
 
-| Split | Records |
+\- Distinct development narratives: 1,092,141
 
-|---|---:|
+\- Redundant exact narrative records: 899,103
 
-| Training | 1,675,180 |
+\- Repeated narrative groups: 147,709
 
-| Validation | 316,064 |
+\- Cross-split duplicate groups: 2,656
 
-| Calibration | 210,802 |
-
-| Test | 77,043 |
+\- Conflicting label groups: 1,525
 
 
 
-Counts are preliminary and precede narrative deduplication.
+Formal narrative deduplication remains pending.
+
+
+
+\## Open Issues
+
+
+
+\- Significant temporal distribution shift.
+
+\- Conda libmamba compatibility warning.
+
+\- Narrative-level leakage prevention.
+
+\- Privacy screening before cloud training.
+
+\- Final model deployment feasibility.
+
+
+
+\## Next Steps
+
+
+
+\- Implement narrative normalisation.
+
+\- Detect exact and near-duplicate narratives.
+
+\- Construct duplicate groups.
+
+\- Handle conflicting product labels.
+
+\- Prepare leakage-controlled chronological splits.
 
 
 
@@ -115,40 +159,4 @@ https://github.com/Shwetaaa11/intelligent-complaint-classification-system
 Streamlit:
 
 https://intelligent-complaint-classification.streamlit.app
-
-
-
-\## Open Issues
-
-
-
-\- Conda libmamba compatibility warning.
-
-\- Significant category distribution shift across time.
-
-\- Narrative-level duplicate detection is pending.
-
-\- Privacy screening before cloud training is pending.
-
-\- Final model deployment feasibility is pending.
-
-
-
-\## Next Steps
-
-
-
-\- Create the EDA notebook.
-
-\- Analyse training and validation data only.
-
-\- Evaluate class imbalance.
-
-\- Analyse complaint lengths and monthly trends.
-
-\- Explore vocabulary and n-grams.
-
-\- Investigate duplicate and templated narratives.
-
-\- Prepare leakage-controlled chronological datasets.
 

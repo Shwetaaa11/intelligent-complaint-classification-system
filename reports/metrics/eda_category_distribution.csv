@@ -1,0 +1,23 @@
+product,dataset_split,complaint_count,share_pct
+Credit reporting or other personal consumer reports,Training,1263988,75.45
+Debt collection,Training,131878,7.87
+Checking or savings account,Training,67915,4.05
+Credit card,Training,67244,4.01
+"Money transfer, virtual currency, or money service",Training,66782,3.99
+Mortgage,Training,23044,1.38
+Student loan,Training,18876,1.13
+Vehicle loan or lease,Training,15221,0.91
+"Payday loan, title loan, personal loan, or advance loan",Training,10090,0.6
+Prepaid card,Training,6904,0.41
+Debt or credit management,Training,3238,0.19
+Credit reporting or other personal consumer reports,Validation,244244,77.28
+Debt collection,Validation,30102,9.52
+Credit card,Validation,11623,3.68
+Checking or savings account,Validation,11450,3.62
+"Money transfer, virtual currency, or money service",Validation,5486,1.74
+Mortgage,Validation,3736,1.18
+Vehicle loan or lease,Validation,3234,1.02
+"Payday loan, title loan, personal loan, or advance loan",Validation,2287,0.72
+Student loan,Validation,2177,0.69
+Prepaid card,Validation,1049,0.33
+Debt or credit management,Validation,676,0.21
